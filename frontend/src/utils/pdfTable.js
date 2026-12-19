@@ -12,7 +12,7 @@ const PDF_DETAILS = {
     title: "Виконавець",
     company: "ФОП Романюк В.А.",
     edrpo: "ЄДРПОУ: 2978904693",
-    iban: 'IBAN: UA403052990262036400953143706',
+    iban: 'IBAN: UA053052990000026005020815659',
     phone: "Телефон:  +380 (96) 261 91 44",
     email: "Email: vasiltromuyk@gmail.com",
   },
